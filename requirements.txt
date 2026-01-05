@@ -1,0 +1,26 @@
+# 本地 AI 智能文献与图像管理助手
+# 依赖包列表
+
+# 核心依赖
+python>=3.8
+
+# 文本处理
+sentence-transformers>=2.2.0
+PyPDF2>=3.0.0
+
+# 图像处理
+torch>=2.0.0
+torchvision>=0.15.0
+openai-clip>=1.0.0
+Pillow>=10.0.0
+
+# 向量数据库
+chromadb>=0.4.0
+
+# 其他工具
+numpy>=1.21.0
+tqdm>=4.64.0
+
+# 可选：用于更高级的PDF处理（如果需要）
+# pdfplumber>=0.9.0
+# pymupdf>=1.22.0
